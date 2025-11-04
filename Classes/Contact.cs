@@ -9,6 +9,11 @@ public class Contact
     public string phonenumber;
     public DateTime birthDate;
 
+    public void setCompany(string company_)
+    {
+        company = company_;
+    }
+
     public string getFullName()
     {
         return $"{lastName} {firstname} {middleName}".Trim();
