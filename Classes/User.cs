@@ -24,4 +24,9 @@ public class User
     {
         Console.WriteLine($"Пользователь {username} вышел из системы");
     }
+
+    public string getName()
+    {
+        return name;
+    }
 }
