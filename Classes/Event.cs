@@ -11,6 +11,11 @@ public class Event
     public Priority priority;
     public List<int> participants = new List<int>();
 
+    public void setTitle(string inputTitle)
+    {
+        title = inputTitle;
+    }
+
     // Operations
     public void setRemember(DateTime reminderTime) 
     {

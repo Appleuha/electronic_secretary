@@ -4,6 +4,7 @@ public class User
     public int userID;
     public string username;
     public string password;
+    public string Name;
 
     // Operations
     public bool login(string password)
