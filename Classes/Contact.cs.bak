@@ -1,0 +1,48 @@
+// FILE: C:/Users/user/Documents/ËÐ2/Classes//Contact.cs
+
+// In this section you can add your own using directives
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BED begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BED end
+
+/// <summary>
+    ///  A class that represents ...
+    /// 
+    ///  @see OtherClasses
+    ///  @author your_name_here
+     /// </summary>
+public class Contact
+{
+    // Attributes
+
+    public int contactID;
+
+    public string lastName;
+
+    public string firstname;
+
+    public string middleName;
+
+    public string company;
+
+    public string phonenumber;
+
+    public DateTime birthDate;
+
+    public Integer newAttr;
+
+    // Operations
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <returns>
+    /// </returns>
+    public  string getFullName()
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000C06 begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000C06 end
+
+    }
+} /* end class Contact */

@@ -1,0 +1,78 @@
+// FILE: C:/Users/user/Documents/ËÐ2/Classes//Document.cs
+
+// In this section you can add your own using directives
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BBB begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BBB end
+
+/// <summary>
+    ///  A class that represents ...
+    /// 
+    ///  @see OtherClasses
+    ///  @author your_name_here
+     /// </summary>
+public class Document
+{
+    // Attributes
+
+    public int documentID;
+
+    public string title;
+
+    public string type;
+
+    public DateTime creationDate;
+
+    public User author;
+
+    public DocumentStatus status;
+
+    // Operations
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <param name="Template">
+    /// </param>
+    /// <returns>
+    /// </returns>
+    public  bool generateFromTemplate( Template)
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BD1 begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BD1 end
+
+    }
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <param name="format">
+    /// </param>
+    /// <returns>
+    /// </returns>
+    public  bool save(FileFormat format)
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BD4 begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BD4 end
+
+    }
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <param name="email">
+    /// </param>
+    /// <returns>
+    /// </returns>
+    public  bool sendToEmail(string email)
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BD8 begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BD8 end
+
+    }
+} /* end class Document */

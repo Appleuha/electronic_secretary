@@ -1,0 +1,54 @@
+// FILE: C:/Users/user/Documents/ËÐ2/Classes//User.cs
+
+// In this section you can add your own using directives
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BDB begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BDB end
+
+/// <summary>
+    ///  A class that represents ...
+    /// 
+    ///  @see OtherClasses
+    ///  @author your_name_here
+     /// </summary>
+public class User
+{
+    // Attributes
+
+    public int userID;
+
+    public string username;
+
+    public string password;
+
+    // Operations
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <param name="password">
+    /// </param>
+    /// <returns>
+    /// </returns>
+    public  bool login(string password)
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BE8 begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BE8 end
+
+    }
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <returns>
+    /// </returns>
+    public  void logout()
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BEB begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BEB end
+
+    }
+} /* end class User */

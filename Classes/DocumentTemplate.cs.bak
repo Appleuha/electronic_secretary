@@ -1,0 +1,20 @@
+// FILE: C:/Users/user/Documents/ËÐ2/Classes//DocumentTemplate.cs
+
+// In this section you can add your own using directives
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000C09 begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000C09 end
+
+/// <summary>
+    ///  A class that represents ...
+    /// 
+    ///  @see OtherClasses
+    ///  @author your_name_here
+     /// </summary>
+public class DocumentTemplate
+{
+    // Attributes
+
+    public int templateID;
+
+    public string name;
+} /* end class DocumentTemplate */

@@ -1,0 +1,82 @@
+// FILE: C:/Users/user/Documents/ËÐ2/Classes//Event.cs
+
+// In this section you can add your own using directives
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000B8F begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000B8F end
+
+/// <summary>
+    ///  A class that represents ...
+    /// 
+    ///  @see OtherClasses
+    ///  @author your_name_here
+     /// </summary>
+public class Event
+{
+    // Attributes
+
+    public int eventID;
+
+    public string title;
+
+    public DateTime dateTime;
+
+    public string location;
+
+    public Integer newAttr;
+
+    public string description;
+
+    public EventType type;
+
+    public Priority priority;
+
+    // Operations
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <param name="reminderTime">
+    /// </param>
+    /// <returns>
+    /// </returns>
+    public  void setRemember(DateTime reminderTime)
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BAF begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BAF end
+
+    }
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <param name="contactID">
+    /// </param>
+    /// <returns>
+    /// </returns>
+    public  void addParticipant(int contactID)
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BB2 begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BB2 end
+
+    }
+
+    /// <summary>
+    ///  An operation that does...
+    /// 
+    ///  @param firstParam a description of this parameter
+    /// </summary>
+    /// <param name="contactID">
+    /// </param>
+    /// <returns>
+    /// </returns>
+    public  void removeParticipant(int contactID)
+    {
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BB7 begin
+    // section 26-13-55--31--12c78640:199d8085e73:-8000:0000000000000BB7 end
+
+    }
+} /* end class Event */
