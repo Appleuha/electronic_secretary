@@ -4,7 +4,15 @@ public class User
     public int userID;
     public string username;
     public string password;
-    public string Name;
+    public string name;
+
+    public void User(int userID_, username_, password_, name_)
+    {
+        this.userID = userID_;
+        this.username = username_;
+        this.password = password_;
+        this.name = name_;
+    }
 
     // Operations
     public bool login(string password)
